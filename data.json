@@ -831,6 +831,21 @@
       "movedAt": null
     },
     {
+      "id": "bmx2flml3",
+      "kind": "loose",
+      "name": "Christmas Lights",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:22.839Z"
+    },
+    {
       "id": "bmx2fll4e",
       "kind": "loose",
       "name": "Small Fake Tree",
@@ -902,10 +917,6 @@
       ],
       "items": [
         {
-          "name": "Christmas Lights",
-          "home": "unit"
-        },
-        {
           "name": "Christmas Candles",
           "home": "unit"
         },
@@ -930,6 +941,14 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:22.839Z",
+      "id": "bmx2flml3",
+      "code": "Christmas Lights",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:20.942Z",
       "id": "bmx2fll4e",
