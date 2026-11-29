@@ -831,6 +831,36 @@
       "movedAt": null
     },
     {
+      "id": "bmx2flw7d",
+      "kind": "loose",
+      "name": "Christmas Lights",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:35.305Z"
+    },
+    {
+      "id": "bmx2fluw6",
+      "kind": "loose",
+      "name": "Christmas Bath Mat",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:33.606Z"
+    },
+    {
       "id": "bmx2fltfx",
       "kind": "loose",
       "name": "Christmas Ornaments",
@@ -960,20 +990,27 @@
         11,
         12
       ],
-      "items": [
-        {
-          "name": "Christmas Bath Mat",
-          "home": "unit"
-        },
-        {
-          "name": "Christmas Lights",
-          "home": "unit"
-        }
-      ],
+      "items": [],
       "movedAt": "2026-11-22T17:36:23.077Z"
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:35.305Z",
+      "id": "bmx2flw7d",
+      "code": "Christmas Lights",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
+    {
+      "t": "2026-11-29T22:49:33.606Z",
+      "id": "bmx2fluw6",
+      "code": "Christmas Bath Mat",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:31.725Z",
       "id": "bmx2fltfx",
