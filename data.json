@@ -831,6 +831,21 @@
       "movedAt": null
     },
     {
+      "id": "bmx2flgz3",
+      "kind": "loose",
+      "name": "Blue Snowman Pillow",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:15.567Z"
+    },
+    {
       "id": "bmx2fled8",
       "kind": "loose",
       "name": "Green Forest Pillow",
@@ -872,10 +887,6 @@
       ],
       "items": [
         {
-          "name": "Blue Snowman Pillow",
-          "home": "unit"
-        },
-        {
           "name": "Small Fake Tree",
           "home": "unit"
         },
@@ -908,6 +919,14 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:15.567Z",
+      "id": "bmx2flgz3",
+      "code": "Blue Snowman Pillow",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:12.188Z",
       "id": "bmx2fled8",
