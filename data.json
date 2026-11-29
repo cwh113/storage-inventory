@@ -831,6 +831,21 @@
       "movedAt": null
     },
     {
+      "id": "bmx2fled8",
+      "kind": "loose",
+      "name": "Green Forest Pillow",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:12.188Z"
+    },
+    {
       "id": "li4",
       "kind": "loose",
       "name": "Christmas Tree Stand",
@@ -856,10 +871,6 @@
         12
       ],
       "items": [
-        {
-          "name": "Green Forest Pillow",
-          "home": "unit"
-        },
         {
           "name": "Blue Snowman Pillow",
           "home": "unit"
@@ -897,6 +908,14 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:12.188Z",
+      "id": "bmx2fled8",
+      "code": "Green Forest Pillow",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-22T17:36:40.681Z",
       "id": "li4",
