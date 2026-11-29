@@ -831,6 +831,36 @@
       "movedAt": null
     },
     {
+      "id": "bmx2flpm6",
+      "kind": "loose",
+      "name": "Christmas Rug",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:26.766Z"
+    },
+    {
+      "id": "bmx2flo50",
+      "kind": "loose",
+      "name": "Christmas Candles",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:24.852Z"
+    },
+    {
       "id": "bmx2flml3",
       "kind": "loose",
       "name": "Christmas Lights",
@@ -917,14 +947,6 @@
       ],
       "items": [
         {
-          "name": "Christmas Candles",
-          "home": "unit"
-        },
-        {
-          "name": "Christmas Rug",
-          "home": "unit"
-        },
-        {
           "name": "Christmas Bath Mat",
           "home": "unit"
         },
@@ -941,6 +963,22 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:26.766Z",
+      "id": "bmx2flpm6",
+      "code": "Christmas Rug",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
+    {
+      "t": "2026-11-29T22:49:24.852Z",
+      "id": "bmx2flo50",
+      "code": "Christmas Candles",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:22.839Z",
       "id": "bmx2flml3",
