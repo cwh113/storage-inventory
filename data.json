@@ -831,6 +831,21 @@
       "movedAt": null
     },
     {
+      "id": "bmx2fltfx",
+      "kind": "loose",
+      "name": "Christmas Ornaments",
+      "home": "unit",
+      "zone": "apt",
+      "from": "su3",
+      "months": [
+        10,
+        11,
+        12
+      ],
+      "items": [],
+      "movedAt": "2026-11-29T22:49:31.725Z"
+    },
+    {
       "id": "bmx2flpm6",
       "kind": "loose",
       "name": "Christmas Rug",
@@ -953,16 +968,20 @@
         {
           "name": "Christmas Lights",
           "home": "unit"
-        },
-        {
-          "name": "Christmas Ornaments",
-          "home": "unit"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
     }
   ],
   "log": [
+    {
+      "t": "2026-11-29T22:49:31.725Z",
+      "id": "bmx2fltfx",
+      "code": "Christmas Ornaments",
+      "from": "SU-3",
+      "to": "apt",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:26.766Z",
       "id": "bmx2flpm6",
