@@ -994,6 +994,10 @@
         {
           "name": "Fall Towels",
           "home": "unit"
+        },
+        {
+          "name": "Orange Taper Candle",
+          "home": "unit"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
