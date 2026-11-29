@@ -990,7 +990,12 @@
         11,
         12
       ],
-      "items": [],
+      "items": [
+        {
+          "name": "Fall Towels",
+          "home": "unit"
+        }
+      ],
       "movedAt": "2026-11-22T17:36:23.077Z"
     }
   ],
