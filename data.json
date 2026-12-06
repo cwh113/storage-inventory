@@ -1008,22 +1008,24 @@
         {
           "name": "Coffee Maker",
           "home": "unit"
+        },
+        {
+          "name": "Wedding Flag",
+          "home": "apt"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
-    },
-    {
-      "id": "bmxcao4f90",
-      "kind": "loose",
-      "name": "Wedding Flag",
-      "home": "apt",
-      "zone": "apt",
-      "months": [],
-      "items": [],
-      "movedAt": null
     }
   ],
   "log": [
+    {
+      "t": "2026-12-06T20:29:11.550Z",
+      "id": "su3",
+      "code": "Wedding Flag",
+      "from": "apt",
+      "to": "SU-3",
+      "by": "Chris"
+    },
     {
       "t": "2026-12-06T20:26:52.384Z",
       "id": "su3",
