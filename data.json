@@ -821,16 +821,6 @@
       "movedAt": "2026-11-22T17:32:20.268Z"
     },
     {
-      "id": "bmvy9u47i0",
-      "kind": "loose",
-      "name": "Coffee Maker",
-      "home": "unit",
-      "zone": "apt",
-      "months": [],
-      "items": [],
-      "movedAt": null
-    },
-    {
       "id": "bmx2flw7d",
       "kind": "loose",
       "name": "Christmas Lights",
@@ -1014,12 +1004,24 @@
         {
           "name": "Picture Frames with Wedding Photos",
           "home": "apt"
+        },
+        {
+          "name": "Coffee Maker",
+          "home": "unit"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
     }
   ],
   "log": [
+    {
+      "t": "2026-12-06T20:26:52.384Z",
+      "id": "su3",
+      "code": "Coffee Maker",
+      "from": "apt",
+      "to": "SU-3",
+      "by": "Chris"
+    },
     {
       "t": "2026-11-29T22:49:35.305Z",
       "id": "bmx2flw7d",
