@@ -1006,6 +1006,10 @@
         {
           "name": "Soap Dispenser",
           "home": "apt"
+        },
+        {
+          "name": "Silver Tray",
+          "home": "apt"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
