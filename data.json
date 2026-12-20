@@ -1024,6 +1024,10 @@
         {
           "name": "Christmas Platter",
           "home": "unit"
+        },
+        {
+          "name": "Christmas Accessories Box",
+          "home": "unit"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
