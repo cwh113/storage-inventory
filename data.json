@@ -1016,6 +1016,14 @@
         {
           "name": "Candles",
           "home": "apt"
+        },
+        {
+          "name": "Wrapping Paper",
+          "home": "unit"
+        },
+        {
+          "name": "Christmas Platter",
+          "home": "unit"
         }
       ],
       "movedAt": "2026-11-22T17:36:23.077Z"
